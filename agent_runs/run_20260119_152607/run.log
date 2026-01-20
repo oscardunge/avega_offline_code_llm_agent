@@ -1,0 +1,6 @@
+=== RUN START ===
+[15:26:07] Python: /Users/oscar/git/venv_python_310_ollama/bin/python
+[15:26:07] Model: gpt-oss:20b
+[15:26:07] Run directory: /Users/oscar/git/agent_runs/run_20260119_152607
+[15:26:07] Dataset found: /Users/oscar/git/data.csv
+[15:26:07] === ITERATION 1 ===
